@@ -1,1 +1,26 @@
-<!-- Empty base template -->
+<div class="app-container">
+  <!-- Top Navigation/Header area -->
+  <app-header [unresolvedCount]="unresolvedCount()"></app-header>
+
+  <!-- Main Content Area -->
+  <main class="content">
+    <div class="header-section">
+      <h1>Issue Tracker Dashboard</h1>
+      <p>Manage your pending and resolved tickets below.</p>
+    </div>
+
+    <!-- Ticket Grid implementation using new control flow -->
+    <div class="ticket-grid">
+      @for (issue of issues(); track issue.id) {
+        <app-ticket-card [issue]="issue" (resolve)="resolveIssue($event)"></app-ticket-card>
+      } @empty {
+        <div class="empty-state">
+          <p>No issues found. Everything is awesome!</p>
+        </div>
+      }
+    </div>
+  </main>
+
+  <!-- Footer Area -->
+  <app-footer></app-footer>
+</div>
