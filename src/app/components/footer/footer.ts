@@ -2,8 +2,15 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-footer',
-  imports: [],
-  templateUrl: './footer.html',
+  standalone: true,
+  template: `
+    <footer>
+      © {{ year }}
+    </footer>
+  `,
   styleUrl: './footer.css',
+  
 })
-export class Footer {}
+export class FooterComponent {
+  year = new Date().getFullYear();
+}
