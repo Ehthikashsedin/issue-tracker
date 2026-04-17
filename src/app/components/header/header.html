@@ -1,1 +1,14 @@
-<p>header works!</p>
+<header class="header">
+  <h1> Issue Tracker Board</h1>
+
+  <div class="count">
+    Unresolved Issues:
+    <strong>{{ count() }}</strong>
+  </div>
+
+  @if (count() === 0) {
+    <p class="all-done"> All issues resolved!</p>
+  } @else {
+    <p>Keep going! You're making progress.</p>
+  }
+</header>

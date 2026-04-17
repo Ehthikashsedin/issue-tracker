@@ -1,1 +1,15 @@
-<p>ticket-card works!</p>
+<div class="card" [class.resolved]="issue().isResolved">
+
+  <h3>{{ issue().title }}</h3>
+
+  <p [class]="issue().priority.toLowerCase()">
+    Priority: {{ issue().priority }}
+  </p>
+
+  @if (!issue().isResolved) {
+    <button (click)="resolve()">Mark as Resolved</button>
+  } @else {
+    <span class="done"> Resolved</span>
+  }
+
+</div>
