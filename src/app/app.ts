@@ -1,22 +1,14 @@
 import { Component, computed, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Header } from './components/header/header';
-import { Footer } from './components/footer/footer';
-import { TicketCard } from './components/ticket-card/ticket-card';
-
-// Note: Teammate will provide the actual Issue model in models/issue.model.ts
-// We use a local type here temporarily so it maps cleanly to what's expected.
-interface Issue {
-  id: number;
-  title: string;
-  priority: string;
-  isResolved: boolean;
-}
+import { FooterComponent } from './components/footer/footer';
+import { TicketCardComponent } from './components/ticket-card/ticket-card';
+import { Issue } from './models/issue.model';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, Header, Footer, TicketCard],
+  imports: [CommonModule, Header, FooterComponent, TicketCardComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

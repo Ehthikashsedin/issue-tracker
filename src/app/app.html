@@ -12,7 +12,7 @@
     <!-- Ticket Grid implementation using new control flow -->
     <div class="ticket-grid">
       @for (issue of issues(); track issue.id) {
-        <app-ticket-card [issue]="issue" (resolve)="resolveIssue($event)"></app-ticket-card>
+        <app-ticket-card [issue]="issue" [onResolve]="(id) => resolveIssue(id)"></app-ticket-card>
       } @empty {
         <div class="empty-state">
           <p>No issues found. Everything is awesome!</p>

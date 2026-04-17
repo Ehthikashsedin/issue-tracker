@@ -3,10 +3,10 @@
 
   <div class="count">
     Unresolved Issues:
-    <strong>{{ count() }}</strong>
+    <strong>{{ unresolvedCount() }}</strong>
   </div>
 
-  @if (count() === 0) {
+  @if (unresolvedCount() === 0) {
     <p class="all-done"> All issues resolved!</p>
   } @else {
     <p>Keep going! You're making progress.</p>

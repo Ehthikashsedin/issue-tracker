@@ -1,20 +1,71 @@
-.card {
-  padding: 12px;
-  margin: 10px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+:host {
+  display: block;
 }
 
-.high { color: red; }
-.medium { color: orange; }
-.low { color: green; }
+/* Card container */
+.card {
+  padding: 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  transition: all 0.2s ease-in-out;
+}
 
+/* Hover effect */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+/* Priority styles */
+.low {
+  color: green;
+  font-weight: 500;
+}
+
+.medium {
+  color: orange;
+  font-weight: 500;
+}
+
+.high {
+  color: red;
+  font-weight: 600;
+}
+
+/* Button styling */
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+/* Resolved state */
 .resolved {
   opacity: 0.6;
   text-decoration: line-through;
 }
 
+/* Resolved label */
 .done {
+  display: inline-block;
+  margin-top: 10px;
   color: green;
   font-weight: bold;
 }

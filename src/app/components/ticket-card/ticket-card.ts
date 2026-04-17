@@ -4,8 +4,8 @@ import { Issue } from '../../models/issue.model';
 @Component({
   selector: 'app-ticket-card',
   standalone: true,
-  templateUrl: './ticket-card.component.html',
-  styleUrls: ['./ticket-card.component.css']
+  templateUrl: './ticket-card.html',
+  styleUrls: ['./ticket-card.css']
 })
 export class TicketCardComponent {
 
